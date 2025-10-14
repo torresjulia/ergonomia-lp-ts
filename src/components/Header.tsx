@@ -17,19 +17,24 @@ export default function Header() {
       <nav className="container mx-auto flex justify-between items-center py-4 px-6">
         <h1 className="text-xl font-bold text-green-700">ErgoPro</h1>
         <div className="flex gap-6">
-          {navItems.map((item) => (
-            <RouterLink
-              key={item.to}
-              to={item.to === "hero" ? "/" : `/${item.to}`}
-              className={`text-gray-700 hover:text-green-700 ${
-                location.pathname === (item.to === "hero" ? "/" : `/${item.to}`)
-                  ? "font-bold"
-                  : ""
-              }`}
-            >
-              {item.name}
-            </RouterLink>
-          ))}
+          {navItems.map((item) => {
+            const path = item.to === "hero" ? "/" : `/${item.to}`;
+            const isActive = location.pathname === path;
+
+            return (
+              <RouterLink
+                key={item.to}
+                to={path}
+                className={`hover:text-green-700 transition-colors duration-200 ${
+                  isActive
+                    ? "text-green-700 font-bold"
+                    : "text-gray-700"
+                }`}
+              >
+                {item.name}
+              </RouterLink>
+            );
+          })}
         </div>
       </nav>
     </header>
