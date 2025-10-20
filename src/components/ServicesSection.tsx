@@ -3,7 +3,7 @@ import { services } from "../data/services";
 
 export default function Services() {
   return (
-    <section id="servicos" className="h-screen flex flex-col justify-center items-cente py-20 bg-green-50 px-6">
+    <section id="servicos" className="min-h-screen flex flex-col justify-center items-cente py-20 bg-green-50 px-6">
       <h3 className="text-3xl font-bold text-center text-green-700 mb-12">
         Serviços
       </h3>

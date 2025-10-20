@@ -9,7 +9,7 @@ export default function Hero() {
       <h2 className="text-4xl md:text-5xl font-bold text-green-800 mb-4">
         Cuidando da sua saúde no trabalho
       </h2>
-      <p className="text-lg md:text-xl text-gray-600 max-w-2xl mb-6">
+      <p className="text-lg md:text-xl text-gray-600 max-w-2xl mb-24">
         Consultoria em ergonomia para empresas e profissionais. Ambiente de
         trabalho saudável é sinônimo de produtividade.
       </p>

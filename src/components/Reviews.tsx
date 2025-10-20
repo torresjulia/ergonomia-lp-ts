@@ -2,7 +2,7 @@ import React from "react";
 
 export default function Reviews() {
   return (
-    <section id="depoimentos" className="h-screen flex flex-col justify-center items-cente py-20 bg-white px-6">
+    <section id="depoimentos" className="min-h-screen flex flex-col justify-center items-cente py-20 bg-white px-6">
       <h3 className="text-3xl font-bold text-center text-green-700 mb-12">
         Depoimentos
       </h3>

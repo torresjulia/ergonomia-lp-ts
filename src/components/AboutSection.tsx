@@ -2,7 +2,7 @@ import React from "react";
 
 export default function AboutSection() {
   return (
-    <section id="sobre" className="h-screen py-20 flex flex-col justify-center items-center bg-white container mx-auto px-6">
+    <section id="sobre" className="min-h-screen py-20 flex flex-col justify-center items-center bg-white container mx-auto px-6">
       <h3 className="text-3xl font-bold text-center text-green-700 mb-8">
         Sobre mim
       </h3>

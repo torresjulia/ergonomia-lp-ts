@@ -2,7 +2,7 @@ import React from "react";
 
 export default function ContactSection() {
   return (
-    <section id="contato" className="h-screen flex flex-col justify-center items-cente py-20 bg-green-50 px-6 text-center">
+    <section id="contato" className="min-h-screen flex flex-col justify-center items-cente py-20 bg-green-50 px-6 text-center">
       <h3 className="text-3xl font-bold text-green-700 mb-8">Contato</h3>
       <p className="mb-6 text-lg text-gray-600">
         Entre em contato para agendar sua consulta ou solicitar uma proposta.
