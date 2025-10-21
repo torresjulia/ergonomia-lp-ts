@@ -9,7 +9,7 @@ export default function Header() {
   const navItems = [
     { name: "Início", to: "hero" },
     { name: "Sobre", to: "about" },
-    { name: "Serviços", to: "services" },
+    { name: "Soluções", to: "services" },
     { name: "Depoimentos", to: "reviews" },
     { name: "Contato", to: "contact" },
   ];

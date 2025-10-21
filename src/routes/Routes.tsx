@@ -5,6 +5,7 @@ import About from "../pages/About";
 import Contact from "../pages/Contact";
 import DefaultLayout from "../components/DefaultLayout";
 import Reviews from "../components/Reviews";
+import ServicePage from "../pages/services/ServicePage";
 
 export default function AppRoutes() {
   return (
@@ -50,6 +51,10 @@ export default function AppRoutes() {
           </DefaultLayout>
         }
       />
+
+      <Route path="/services/:slug" element={<ServicePage />} />
+      <Route path="/services/:slug" element={<ServicePage />} />
+      <Route path="/services/:slug" element={<ServicePage />} />
     </Routes>
   );
 }

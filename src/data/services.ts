@@ -2,15 +2,15 @@ import type { Services } from "../types/Services";
 
 export const services: Services[] = [
   {
-    title: "Avaliação Ergonômica",
-    desc: "Análise completa do ambiente de trabalho e recomendações personalizadas.",
+    title: "Ginástica Laboral",
+    desc: "Sessões de alongamento e exercícios no ambiente de trabalho para reduzir o estresse e prevenir lesões.",
   },
   {
-    title: "Consultoria Empresarial",
-    desc: "Apoio na adequação às normas regulamentadoras e melhoria de processos.",
+    title: "Ergonomia",
+    desc: "Assessoria ergonômica que visa prevenir DORTs e acidentes de trabalho, avaliando postos, projetos e equipamentos, conforme os parâmetros da NR-17.",
   },
   {
-    title: "Treinamentos",
-    desc: "Capacitação de colaboradores para práticas saudáveis no dia a dia.",
+    title: "Quick Massage",
+    desc: "Massagem rápida e relaxante para aliviar tensões e melhorar o bem-estar durante o expediente.",
   },
 ];
