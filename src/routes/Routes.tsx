@@ -5,7 +5,10 @@ import About from "../pages/About";
 import Contact from "../pages/Contact";
 import DefaultLayout from "../components/DefaultLayout";
 import Reviews from "../components/Reviews";
-import ServicePage from "../pages/services/ServicePage";
+// import ServicePage from "../pages/services/ServicePage";
+import GinasticaLaboral from "../pages/services/GinasticaLaboral";
+import Ergonomia from "../pages/services/Ergonomia";
+import QuickMassage from "../pages/services/QuickMassage";
 
 export default function AppRoutes() {
   return (
@@ -52,9 +55,9 @@ export default function AppRoutes() {
         }
       />
 
-      <Route path="/services/:slug" element={<ServicePage />} />
-      <Route path="/services/:slug" element={<ServicePage />} />
-      <Route path="/services/:slug" element={<ServicePage />} />
+      <Route path="/services/ginastica-laboral" element={<GinasticaLaboral />} />
+      <Route path="/services/ergonomia" element={<Ergonomia />} />
+      <Route path="/services/quick-massage" element={<QuickMassage />} />
     </Routes>
   );
 }
